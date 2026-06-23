@@ -1,0 +1,205 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#548687;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    color:white;
+    transition:0.4s;
+}
+
+body.dark{
+    background:#1b1b1b;
+    color:white;
+}
+
+h1{
+    margin-top:20px;
+    font-size:3rem;
+}
+
+/* Player Inputs */
+.players{
+    margin-top:20px;
+}
+
+.players input{
+    padding:10px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    font-size:1rem;
+    outline:none;
+}
+
+/* Option Buttons */
+.options{
+    margin-top:15px;
+}
+
+.options button{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:black;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.options button:hover{
+    background:#333;
+}
+
+/* Score Board */
+.score-board{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-top:20px;
+}
+
+.score{
+    background:white;
+    color:black;
+    padding:15px 30px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+.score h2{
+    font-size:2rem;
+}
+
+.score p{
+    font-size:1.5rem;
+}
+
+/* Turn Text */
+#turn{
+    margin-top:20px;
+    font-size:2rem;
+}
+
+/* Game Area */
+.container{
+    height:60vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.game{
+    height:60vmin;
+    width:60vmin;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:1.5vmin;
+}
+
+.box{
+    height:18vmin;
+    width:18vmin;
+    border:none;
+    border-radius:1rem;
+    background:#ffffc7;
+    cursor:pointer;
+    font-size:8vmin;
+    transition:0.3s;
+}
+
+.box:hover{
+    background:#ffe082;
+}
+
+/* X and O Colors */
+.x{
+    color:red;
+}
+
+.o{
+    color:blue;
+}
+
+/* Winner Boxes */
+.win{
+    background:limegreen !important;
+    color:white !important;
+    transform:scale(1.1);
+}
+
+/* Message */
+#message{
+    margin-top:10px;
+    font-size:2rem;
+}
+
+/* Bottom Buttons */
+.buttons{
+    margin-top:20px;
+}
+
+#new-btn,
+#reset-btn{
+    padding:15px 25px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:black;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#new-btn:hover,
+#reset-btn:hover{
+    background:#333;
+}
+
+/* About Button */
+#about-btn{
+    background:#6a1b9a;
+}
+
+#about-btn:hover{
+    background:#8e24aa;
+}
+
+/* Footer */
+footer{
+    margin-top:30px;
+    padding:15px;
+    font-size:1rem;
+}
+
+/* Mobile Responsive */
+@media(max-width:600px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    #turn{
+        font-size:1.5rem;
+    }
+
+    .score-board{
+        gap:20px;
+    }
+
+    .score{
+        padding:10px 20px;
+    }
+
+    .players input{
+        width:80%;
+    }
+
+}
